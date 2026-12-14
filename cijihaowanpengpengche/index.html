@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>刺激好玩碰碰车_碰碰车主题乐园_亲子娱乐碰碰车体验</title>
+<meta name="description" content="刺激好玩碰碰车主题乐园，提供室内外碰碰车项目、安全防护设施与亲子娱乐体验，适合家庭周末出游与团队活动，欢乐刺激一站式畅玩。">
+<meta name="keywords" content="刺激好玩碰碰车,碰碰车主题乐园,亲子娱乐,碰碰车体验">
+<meta name="author" content="刺激好玩碰碰车">
+<meta name="theme-color" content="#1f4fd8">
+<link rel="canonical" href="https://www.pengpengche-happy.example/">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-deep:#14328f;
+  --brand-soft:#e8efff;
+  --accent:#ff7a1a;
+  --accent-soft:#fff1e3;
+  --ink:#16213d;
+  --ink-2:#41506e;
+  --line:#d9e1f2;
+  --bg:#f5f8ff;
+  --white:#ffffff;
+  --ok:#12805c;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(20,50,143,.10);
+  --shadow-hover:0 16px 38px rgba(20,50,143,.20);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3,h4{line-height:1.35;color:var(--ink);}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+/* 顶部信息条 */
+.topbar{background:var(--brand-deep);color:#dce6ff;font-size:.82rem;}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between;align-items:center;padding:.45rem 0;}
+.topbar span{display:inline-flex;align-items:center;gap:.35rem;}
+.topbar b{color:#fff;font-weight:600;}
+
+/* 导航 */
+header.site-head{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.16rem;letter-spacing:.5px;color:var(--brand-deep);}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;box-shadow:var(--shadow);
+}
+.nav-links{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0;}
+.nav-links a{
+  display:inline-block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;text-decoration:none;transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:12px;
+  width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(1200px 600px at 15% -10%,#2f66f0 0%,transparent 60%),
+             radial-gradient(900px 500px at 95% 10%,#ff8b3d 0%,transparent 55%),
+             linear-gradient(160deg,#16307f 0%,#1f4fd8 55%,#2a5de0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.14),transparent);pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.6rem 0 4rem;}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);padding:.32rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.9rem);margin:.9rem 0 .8rem;color:#fff;font-weight:800;}
+.hero h1 em{font-style:normal;color:#ffd7a8;}
+.hero p.lead{color:#e4ecff;font-size:1.02rem;max-width:34em;margin:0 0 1.5rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px);}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(255,122,26,.35);}
+.btn-primary:hover{background:#ff8f3d;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);}
+.btn-outline{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-outline:hover{border-color:var(--brand);}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(6,20,70,.45);transform:rotate(.6deg);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;max-width:34rem;}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.7rem .8rem;}
+.hero-stats strong{display:block;font-size:1.28rem;color:#fff;line-height:1.2;}
+.hero-stats small{color:#cbd8ff;font-size:.78rem;}
+
+/* 通用 section */
+section.block{padding:3.4rem 0;}
+.section-head{max-width:46rem;margin-bottom:1.9rem;}
+.section-head .tag{display:inline-block;font-size:.8rem;font-weight:700;color:var(--brand);background:var(--brand-soft);padding:.24rem .72rem;border-radius:999px;letter-spacing:.6px;}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.65rem 0 .5rem;}
+.section-head p{margin:0;color:var(--ink-2);}
+
+/* 亮点卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcccf5;}
+.card .icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.25rem;
+  background:linear-gradient(135deg,var(--brand-soft),#fff);border:1px solid #cddaf7;margin-bottom:.9rem;
+}
+.card h3{margin:0 0 .45rem;font-size:1.08rem;}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem;}
+
+/* 项目展示 */
+.ride-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;}
+.ride{
+  background:var(--white);border:1px solid var(--line);border-radius:20px;overflow:hidden;
+  box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column;
+}
+.ride:hover,.ride:focus-within{box-shadow:var(--shadow-hover);transform:translateY(-4px);}
+.ride img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .5s;}
+.ride:hover img{transform:scale(1.04);}
+.ride-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.ride-body h3{margin:0;font-size:1.14rem;}
+.ride-body p{margin:0;color:var(--ink-2);font-size:.94rem;}
+.badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.6rem;}
+.badge{font-size:.76rem;background:var(--accent-soft);color:#a24c00;border:1px solid #ffd9b8;border-radius:999px;padding:.12rem .6rem;font-weight:600;}
+.badge.blue{background:var(--brand-soft);color:var(--brand-deep);border-color:#c6d6fa;}
+
+/* 筛选区 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,79,216,.28);}
+.searchbox{display:flex;gap:.5rem;margin-left:auto;}
+.searchbox input{
+  border:1px solid var(--line);border-radius:11px;padding:.5rem .9rem;font-size:.9rem;
+  min-width:180px;font-family:inherit;color:var(--ink);background:#fff;
+}
+.searchbox input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft);}
+.filter-hint{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem;}
+.filter-hint b{color:var(--brand-deep);}
+
+/* 安全清单 */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.split figure img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+.checklist{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.7rem;}
+.checklist li{display:flex;gap:.65rem;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;font-size:.94rem;color:var(--ink-2);}
+.checklist li b{color:var(--ink);display:block;font-size:.98rem;}
+.checklist .tick{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;font-size:.75rem;margin-top:.2rem;}
+
+/* 数据条 */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.metric{background:linear-gradient(160deg,#fff, #f0f5ff);border:1px solid var(--line);border-radius:16px;padding:1.2rem;text-align:center;box-shadow:var(--shadow);}
+.metric strong{display:block;font-size:1.65rem;color:var(--brand-deep);line-height:1.2;}
+.metric span{font-size:.84rem;color:var(--ink-2);}
+
+/* 文章/资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.55rem;transition:.25s;}
+.news:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.news time{font-size:.79rem;color:var(--brand);font-weight:700;letter-spacing:.4px;}
+.news h3{margin:0;font-size:1.02rem;}
+.news p{margin:0;color:var(--ink-2);font-size:.9rem;}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:var(--shadow);}
+.faq details{border-bottom:1px solid var(--line);}
+.faq details:last-child{border-bottom:none;}
+.faq summary{
+  cursor:pointer;padding:1.05rem 1.25rem;font-weight:700;font-size:1rem;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:.2s;
+}
+.faq summary:hover{background:var(--brand-soft);}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand);font-weight:700;transition:.2s;line-height:1;}
+.faq details[open] summary::after{content:"–";}
+.faq details[open] summary{background:#f4f8ff;color:var(--brand-deep);}
+.faq .answer{padding:0 1.25rem 1.1rem;color:var(--ink-2);font-size:.94rem;}
+
+/* 互动条 */
+.actionbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.6rem;background:#fff;border:1px solid var(--line);border-radius:16px;padding:.9rem 1.1rem;box-shadow:var(--shadow);}
+.actionbar .spacer{flex:1 1 auto;}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.42rem .95rem;font-size:.88rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);}
+.act[aria-pressed="true"]{background:var(--accent-soft);border-color:#ffc79a;color:#a24c00;}
+.act.liked{background:#ffeef2;border-color:#ffc2d1;color:#c21c48;}
+.act.saved{background:var(--brand-soft);border-color:#c6d6fa;color:var(--brand-deep);}
+.act.share:hover{background:#eaf6ff;border-color:#a9d5f5;color:#0a6aa8;}
+
+/* 页脚 */
+footer.site-foot{background:#101a38;color:#b9c6e6;padding:3rem 0 1.6rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.foot-brand .logo{color:#fff;margin-bottom:.7rem;}
+.foot-brand p{font-size:.9rem;color:#9fb0d6;margin:0 0 .9rem;}
+.foot-grid h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.foot-grid ul a{color:#a9bade;font-size:.9rem;text-decoration:none;}
+.foot-grid ul a:hover{color:#fff;text-decoration:none;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;justify-content:space-between;font-size:.82rem;color:#8fa1c9;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,140%);
+  background:#101a38;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);z-index:200;transition:transform .35s ease,opacity .35s;opacity:0;
+  max-width:86vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0);opacity:1;}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,79,216,.4);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);}
+
+/* 弹窗 */
+.modal-mask{position:fixed;inset:0;background:rgba(10,18,40,.55);display:none;z-index:300;padding:1rem;overflow:auto;}
+.modal-mask.show{display:grid;place-items:center;}
+.modal{background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem;}
+.modal p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem;}
+.modal .row{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.8rem 0 3.2rem;}
+  .hero-figure{max-width:560px;transform:none;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .news-grid{grid-template-columns:repeat(2,1fr);}
+  .metrics{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .split{grid-template-columns:1fr;gap:1.6rem;}
+  .split figure{max-width:560px;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  .nav-toggle{display:flex;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.15rem;
+    box-shadow:0 16px 30px rgba(20,50,143,.14);display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .8rem;}
+  .hero-stats{grid-template-columns:1fr;max-width:none;}
+  .grid-3,.ride-grid,.news-grid{grid-template-columns:1fr;}
+  .metrics{grid-template-columns:1fr 1fr;}
+  .searchbox{width:100%;margin-left:0;}
+  .searchbox input{flex:1;min-width:0;}
+  .foot-grid{grid-template-columns:1fr;}
+  section.block{padding:2.4rem 0;}
+  .to-top{right:14px;bottom:14px;width:42px;height:42px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>📍 城市中心馆 · 室内恒温赛道全年开放</span>
+    <span>☎ 预约热线 <b>400-807-6616</b> ｜ 营业时间 <b>09:30–21:30</b></span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="刺激好玩碰碰车首页">
+      <span class="mark" aria-hidden="true">碰</span>
+      <span>刺激好玩碰碰车</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#features">乐园亮点</a></li>
+      <li><a href="#rides">项目精选</a></li>
+      <li><a href="#filter">主题筛选</a></li>
+      <li><a href="#safety">安全守护</a></li>
+      <li><a href="#news">最新资讯</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">🏁 2026 全新升级 · 室内外双赛道</span>
+        <h1 id="hero-title">刺激好玩碰碰车，<em>碰撞出全家的笑声</em></h1>
+        <p class="lead">刺激好玩碰碰车主题乐园把速度感、碰撞感与安全感放在同一辆车上。七分钟一局的环形赛道，六台车自由追逐，从亲子家庭到朋友组队，都能在这里找到恰到好处的刺激。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#rides">查看项目精选</a>
+          <a class="btn btn-ghost" href="#safety">了解安全守护</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>32</strong><small>辆主题碰碰车常驻</small></div>
+          <div><strong>7 分钟</strong><small>单局畅玩时长</small></div>
+          <div><strong>98.6%</strong><small>家庭游客复访意愿</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=70" alt="刺激好玩碰碰车乐园室内赛道全景与彩色碰碰车" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 乐园亮点 -->
+  <section class="block" id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">乐园亮点</span>
+        <h2 id="features-title">为什么刺激好玩碰碰车成为周末热门去处</h2>
+        <p>我们把一条普通赛道拆成多个可玩层次：低速亲子区、标准追逐区、灯光音乐区，让不同年龄的游客都能找到与刺激好玩碰碰车匹配的节奏。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">⚡</div>
+          <h3>即时反馈的碰撞感</h3>
+          <p>车身采用柔性缓冲环，撞击瞬间有清晰的回弹与声光反馈，刺激好玩碰碰车的乐趣就在一次次轻碰里被放大，不靠夸张速度也能让人心跳加快。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">👨‍👩‍👧</div>
+          <h3>亲子同乘的友好设计</h3>
+          <p>双座车型支持一大一小同车，家长可全程陪护。刺激好玩碰碰车针对儿童身高设置独立低速车道，让第一次上车的小朋友也能安心体验。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎵</div>
+          <h3>灯光音乐主题局</h3>
+          <p>每晚整点的灯光音乐场次会同步变换赛道氛围灯与背景节奏，刺激好玩碰碰车在声光变化中呈现另一种情绪，适合朋友聚会与打卡拍照。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🛞</div>
+          <h3>低门槛的驾驶体验</h3>
+          <p>方向盘式操控加脚踏加速，三分钟讲解即可上手。刺激好玩碰碰车不需要驾驶经验，成人、青少年都能快速进入状态。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🧊</div>
+          <h3>四季恒温的室内馆</h3>
+          <p>主赛道位于室内恒温空间，盛夏不晒、冬季不冷。刺激好玩碰碰车的室外延伸赛道则在春秋两季开放，形成全年可玩的组合。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎟️</div>
+          <h3>灵活的通票机制</h3>
+          <p>单局票、三局票、家庭套票与团体包场并行，可按需组合。刺激好玩碰碰车建议首次体验选择三局票，更能感受到赛道节奏的变化。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 项目精选 -->
+  <section class="block" id="rides" aria-labelledby="rides-title" style="background:#eef4ff;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">项目精选</span>
+        <h2 id="rides-title">六条赛道，六种刺激好玩碰碰车玩法</h2>
+        <p>从入门到进阶，每一条赛道都为不同的游玩目的设计。你可以按年龄、按人数、按心情挑选今天要上的车。</p>
+      </div>
+      <div class="ride-grid">
+        <article class="ride">
+          <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=800&q=70" alt="刺激好玩碰碰车亲子低速环道上的双座车辆" width="800" height="450" loading="lazy">
+          <div class="ride-body">
+            <h3>亲子慢速环道</h3>
+            <p>限速设计配合加宽车身，家长与孩子同乘一车，沿环形路线缓缓巡游。途中有柔和灯光与卡通标识，是刺激好玩碰碰车最适合初次体验的赛道。</p>
+            <div class="badges"><span class="badge blue">适合 3 岁以上</span><span class="badge">双座同乘</span></div>
+          </div>
+        </article>
+        <article class="ride">
+          <img src="https://images.unsplash.com/photo-1508974239320-0a029497e820?auto=format&fit=crop&w=800&q=70" alt="刺激好玩碰碰车标准追逐赛道俯视视角" width="800" height="450" loading="lazy">
+          <div class="ride-body">
+            <h3>标准追逐赛道</h3>
+            <p>六台车同场自由追逐，中央设有缓冲柱与转向缓冲区。刺激好玩碰碰车在这里呈现最经典的碰撞节奏，适合朋友之间来一场轻量对抗。</p>
+            <div class="badges"><span class="badge blue">六车同场</span><span class="badge">热门场次</span></div>
+          </div>
+        </article>
+        <article class="ride">
+          <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=800&q=70" alt="刺激好玩碰碰车夜间灯光音乐主题赛道" width="800" height="450" loading="lazy">
+          <div class="ride-body">
+            <h3>灯光音乐主题局</h3>
+            <p>整点开启的限定场次，赛道灯带随节拍变换色彩。刺激好玩碰碰车在音乐与光影中变成移动的舞台，是社交平台出片率最高的项目。</p>
+            <div class="badges"><span class="badge">整点限定</span><span class="badge blue">拍照友好</span></div>
+          </div>
+        </article>
+        <article class="ride">
+          <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=70" alt="刺激好玩碰碰车团体包场赛道场景" width="800" height="450" loading="lazy">
+          <div class="ride-body">
+            <h3>团体包场挑战赛</h3>
+            <p>为生日会、班级活动与企业团建准备的包场模式，包含分组计时与积分榜。刺激好玩碰碰车的团体玩法强调配合与策略，碰撞只是开始。</p>
+            <div class="badges"><span class="badge blue">可预约包场</span><span class="badge">积分排名</span></div>
+          </div>
+        </article>
+        <article class="ride">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=70" alt="刺激好玩碰碰车室外延伸赛道" width="800" height="450" loading="lazy">
+          <div class="ride-body">
+            <h3>室外延伸赛道</h3>
+            <p>春秋两季开放的露天场地，视野开阔、地面平整。刺激好玩碰碰车在室外赛道加入了更长的直道，让追逐路线更有变化。</p>
+            <div class="badges"><span class="badge">季节开放</span><span class="badge blue">长直道</span></div>
+          </div>
+        </article>
+        <article class="ride">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="刺激好玩碰碰车新手教学体验区" width="800" height="450" loading="lazy">
+          <div class="ride-body">
+            <h3>新手体验与教学区</h3>
+            <p>每场开局前五分钟由工作人员讲解操控与安全要点。刺激好玩碰碰车把教学放在体验区完成，正式上场时更从容，撞得更放心。</p>
+            <div class="badges"><span class="badge blue">免费讲解</span><span class="badge">随时加入</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 筛选 -->
+  <section class="block" id="filter" aria-labelledby="filter-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">主题筛选</span>
+        <h2 id="filter-title">按你的偏好挑选刺激好玩碰碰车场次</h2>
+        <p>使用标签与搜索框快速定位，筛选结果会即时更新数量提示。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="场次类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部场次</button>
+        <button class="chip" data-filter="family" aria-pressed="false">亲子同乘</button>
+        <button class="chip" data-filter="friends" aria-pressed="false">朋友追逐</button>
+        <button class="chip" data-filter="night" aria-pressed="false">灯光音乐</button>
+        <button class="chip" data-filter="group" aria-pressed="false">团体包场</button>
+        <div class="searchbox">
+          <label class="sr-only" for="searchInput">搜索场次</label>
+          <input id="searchInput" type="search" placeholder="搜索场次关键词…" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">当前展示 <b>6</b> 个场次，可按标签或关键词继续缩小范围。</p>
+      <div class="news-grid" id="scheduleGrid">
+        <article class="news" data-cat="family friends">
+          <time>每日 10:00 / 14:00</time>
+          <h3>家庭欢乐场</h3>
+          <p>以亲子同乘为主，节奏舒缓，刺激好玩碰碰车为小朋友保留更多安全距离。</p>
+        </article>
+        <article class="news" data-cat="friends">
+          <time>每日 11:30 / 16:30</time>
+          <h3>朋友追逐场</h3>
+          <p>六车同场自由碰撞，适合三五好友组队上场，刺激好玩碰碰车的高人气时段。</p>
+        </article>
+        <article class="news" data-cat="night friends">
+          <time>每日 19:00 / 20:00 / 21:00</time>
+          <h3>灯光音乐场</h3>
+          <p>声光电同步切换，赛道氛围感拉满，是刺激好玩碰碰车夜里最具话题度的场次。</p>
+        </article>
+        <article class="news" data-cat="group">
+          <time>需提前 3 天预约</time>
+          <h3>团体包场场</h3>
+          <p>含分组计时与积分榜，适合生日会、班级活动，刺激好玩碰碰车提供专属主持。</p>
+        </article>
+        <article class="news" data-cat="family group">
+          <time>周末 09:30 起</time>
+          <h3>亲子早鸟场</h3>
+          <p>人少车多、票价友好，适合第一次接触刺激好玩碰碰车的小朋友慢慢熟悉。</p>
+        </article>
+        <article class="news" data-cat="friends night">
+          <time>周五至周日 22:00</time>
+          <h3>深夜加开场</h3>
+          <p>为夜归人群准备的短局模式，刺激好玩碰碰车用七分钟收尾一天的疲惫。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 安全 -->
+  <section class="block" id="safety" aria-labelledby="safety-title" style="background:#fff;">
+    <div class="wrap split">
+      <div>
+        <div class="section-head" style="margin-bottom:1rem;">
+          <span class="tag">安全守护</span>
+          <h2 id="safety-title">刺激好玩碰碰车的四层安全防线</h2>
+          <p>刺激与安全并不冲突。我们把安全做成可检查、可追溯的流程，落实到每一次上车。</p>
+        </div>
+        <ul class="checklist">
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>车辆每日点检</b>每辆车在上岗前完成刹车、电瓶、安全带与缓冲环检查，检查记录张贴在赛道入口。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>赛道柔性缓冲</b>四周加装弹性护栏与吸能柱，碰撞力被层层分散，刺激好玩碰碰车的乐趣不靠硬碰硬。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>全程现场值守</b>每个场次配备安全员，负责发车、限速提醒与异常处理，随时可以叫停赛道。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>身高与年龄分级</b>按身高划分可乘车型，儿童区域独立限速，家长可同车陪护。</span></li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="刺激好玩碰碰车安全员在赛道旁值守检查车辆" width="800" height="640" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section class="block" id="stats" aria-labelledby="stats-title" style="padding-top:0;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">场馆实况</span>
+        <h2 id="stats-title">看得见的运营数据</h2>
+        <p>我们持续记录赛道运行与游客反馈，让刺激好玩碰碰车的体验稳步提升。</p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><strong>1.8 万+</strong><span>月度体验人次</span></div>
+        <div class="metric"><strong>32 辆</strong><span>主题车辆常驻</span></div>
+        <div class="metric"><strong>6 条</strong><span>可切换赛道</span></div>
+        <div class="metric"><strong>4.9 / 5</strong><span>游客综合评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section class="block" id="news" aria-labelledby="news-title" style="background:#eef4ff;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">最新资讯</span>
+        <h2 id="news-title">刺激好玩碰碰车近期动态</h2>
+        <p>场馆更新、玩法调整与主题活动的第一手消息，都会在这里同步。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time>2026 年 12 月 1 日</time>
+          <h3>冬季暖场计划上线</h3>
+          <p>室内馆延长至 21:30 闭馆，工作日晚间开放双倍场次，刺激好玩碰碰车的冬季体验更宽松。</p>
+        </article>
+        <article class="news">
+          <time>2026 年 11 月 26 日</time>
+          <h3>第 8 代缓冲环换装</h3>
+          <p>全馆车辆完成新一轮缓冲环更换，回弹更柔和、噪音更低，碰撞反馈依旧清晰。</p>
+        </article>
+        <article class="news">
+          <time>2026 年 11 月 18 日</time>
+          <h3>积分榜单开启赛季制</h3>
+          <p>团体场引入季度积分榜，排名前二十的队伍可获赠下一季体验券，刺激好玩碰碰车更好组队。</p>
+        </article>
+        <article class="news">
+          <time>2026 年 11 月 9 日</time>
+          <h3>新手教学区扩容</h3>
+          <p>体验区新增两块模拟方向盘台，教学排队时间缩短，首次接触刺激好玩碰碰车更省心。</p>
+        </article>
+        <article class="news">
+          <time>2026 年 10 月 30 日</time>
+          <h3>灯光音乐场次翻倍</h3>
+          <p>应游客反馈，周末灯光音乐场由两场增至四场，声光程序同步升级，氛围更集中。</p>
+        </article>
+        <article class="news">
+          <time>2026 年 10 月 21 日</time>
+          <h3>亲子早鸟票回归</h3>
+          <p>周末 09:30 场次恢复早鸟价，家庭套票含三局体验与饮品券，适合轻量出游。</p>
+        </article>
+      </div>
+      <div class="actionbar" role="group" aria-label="文章互动">
+        <button class="act" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">328</span></button>
+        <button class="act" id="saveBtn" aria-pressed="false">🔖 收藏</button>
+        <button class="act share" id="copyBtn">🔗 复制链接</button>
+        <button class="act share" id="shareBtn">📣 分享提示</button>
+        <span class="spacer"></span>
+        <button class="act" id="authorBtn">👤 作者信息</button>
+        <button class="act" id="reportBtn">🚩 举报反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" aria-labelledby="faq-title">
+    <div class="wrap" style="max-width:900px;">
+      <div class="section-head">
+        <span class="tag">常见问答</span>
+        <h2 id="faq-title">关于刺激好玩碰碰车的高频问题</h2>
+        <p>首次来访前，这些答案能帮你安排得更从容。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>多大的孩子可以玩刺激好玩碰碰车？</summary>
+          <div class="answer">亲子慢速环道建议 3 岁以上、身高满 95 厘米，由家长同车陪护；标准追逐赛道建议身高满 120 厘米独立驾驶。现场会再次量测身高，以安全员判定为准。</div>
+        </details>
+        <details>
+          <summary>一局能玩多久，需要提前排队吗？</summary>
+          <div class="answer">单局约 7 分钟，含上车与讲解时间。周末与节假日建议提前 15 分钟到赛道入口排队，晚间灯光音乐场人气较高，可优先选择 19:00 前场次。</div>
+        </details>
+        <details>
+          <summary>刺激好玩碰碰车会晕车吗？</summary>
+          <div class="answer">车辆为低速碰撞型，直线速度不高，主要体验来自方向变化与轻碰。对旋转敏感的游客建议选择亲子慢速环道，并避免连续多局乘坐。</div>
+        </details>
+        <details>
+          <summary>可以团体包场吗，怎么预约？</summary>
+          <div class="answer">可以。10 人以上即可申请团体包场，含分组计时、积分榜与专属主持。建议提前 3 天通过热线 400-807-6616 或现场服务台登记，包场时段可定制。</div>
+        </details>
+        <details>
+          <summary>场馆内可以拍照和录像吗？</summary>
+          <div class="answer">可以，但请在赛道外侧的安全区拍摄，不要跨越护栏。灯光音乐场鼓励拍照打卡，工作人员会在不影响安全的前提下提供协助。</div>
+        </details>
+        <details>
+          <summary>门票包含哪些内容，可以退改吗？</summary>
+          <div class="answer">单局票含一次 7 分钟体验与教学讲解；三局票与家庭套票可当日分次使用。未使用的场次支持当日内改期，具体以现场票务规则为准。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot" id="contact">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top"><span class="mark" aria-hidden="true">碰</span><span>刺激好玩碰碰车</span></a>
+        <p>以碰撞为语言的家庭娱乐空间。刺激好玩碰碰车用一圈赛道，装下周末的笑声、朋友的起哄和孩子的第一次驾驶。</p>
+        <p>地址：城市中心馆 · 欢乐大道 66 号 3 层</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#features">乐园亮点</a></li>
+          <li><a href="#rides">项目精选</a></li>
+          <li><a href="#filter">主题筛选</a></li>
+          <li><a href="#safety">安全守护</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>游玩指南</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#news">最新资讯</a></li>
+          <li><a href="#stats">场馆实况</a></li>
+          <li><a href="#contact">预约与联系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="tel:4008076616">预约热线 400-807-6616</a></li>
+          <li><a href="mailto:hello@pengpengche-happy.example">合作邮箱 hello@pengpengche-happy.example</a></li>
+          <li><a href="#contact">营业时间 09:30–21:30</a></li>
+          <li><a href="#contact">团体包场请提前 3 天</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 刺激好玩碰碰车 主题乐园. 保留所有权利.</span>
+      <span>本站内容为品牌展示样例，用于呈现刺激好玩碰碰车的玩法与服务信息。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="row">
+      <button class="btn btn-outline" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AmusementPark",
+  "name": "刺激好玩碰碰车",
+  "url": "https://www.pengpengche-happy.example/",
+  "description": "刺激好玩碰碰车主题乐园，提供室内外碰碰车项目、安全防护设施与亲子娱乐体验，适合家庭周末出游与团队活动。",
+  "telephone": "+86-400-807-6616",
+  "openingHours": "Mo-Su 09:30-21:30",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "欢乐大道66号3层",
+    "addressCountry": "CN"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "1862"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  if(navToggle && navLinks){
+    navToggle.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    navLinks.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    if(!modalMask) return;
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){
+    if(modalMask) modalMask.classList.remove('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = 328;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.classList.toggle('liked', liked);
+    likeCount.textContent = liked ? baseLikes + 1 : baseLikes;
+    showToast(liked ? '已标记为有用，感谢反馈' : '已取消标记');
+  });
+
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.textContent = saved ? '🔖 已收藏' : '🔖 收藏';
+    showToast(saved ? '已收藏本篇资讯' : '已取消收藏');
+  });
+
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        copyBtn.textContent = '✅ 已复制';
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){ copyBtn.textContent = '🔗 复制链接'; }, 2000);
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：把本页链接发给朋友，一起约场');
+  });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('作者信息', '刺激好玩碰碰车场馆运营组，负责赛道更新、玩法设计与游客反馈整理。本页内容由运营组整理发布于 2026 年 12 月 3 日。');
+  });
+
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('举报反馈', '如发现页面信息有误或体验问题，可拨打 400-807-6616 转运营组，或发送邮件至 hello@pengpengche-happy.example，我们会在两个工作日内回应。');
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#scheduleGrid .news'));
+  var hint = document.getElementById('filterHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = card.textContent.toLowerCase();
+      var catOk = activeFilter === 'all' || cat.indexOf(activeFilter) !== -1;
+      var textOk = !q || text.indexOf(q) !== -1;
+      var visible = catOk && textOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    hint.innerHTML = '当前展示 <b>' + shown + '</b> 个场次' + (q ? '，关键词“' + q.replace(/[<>&]/g,'') + '”' : '') + '。';
+    if(shown === 0){
+      hint.innerHTML = '没有匹配的场次，试试其他标签或关键词，例如「亲子」「灯光」。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+})();
+</script>
+
+</body>
+</html>
